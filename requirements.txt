@@ -1,0 +1,8 @@
+fonttools==4.69.1
+huggingface_hub==2.7.0
+numpy==2.5.5
+opencv-python-headless==5.1.0.95
+pikepdf==10.18.4
+pillow==13.0.0
+pyclipper==1.4.0
+pypdfium2==5.15.2
